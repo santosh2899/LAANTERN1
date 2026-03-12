@@ -22,15 +22,26 @@ const Header = () => {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-md gold-border border-t-0 border-x-0">
       <div className="container mx-auto flex items-center justify-between py-3 px-4">
+        
+        {/* Logo */}
         <a href="#home" className="flex items-center gap-3">
-          <img src={logo} alt="Laantern Corporate Solutions Logo" className="h-10 w-10 rounded-full object-cover" />
+          <img
+            src={logo}
+            alt="Laantern Corporate Solutions Logo"
+            className="h-10 w-10 rounded-full object-cover"
+          />
           <div className="hidden sm:block">
-            <span className="font-display text-sm font-bold gold-gradient-text">LAANTERN CORPORATE</span>
+            <span className="font-display text-sm font-bold gold-gradient-text">
+              LAANTERN CORPORATE
+            </span>
             <br />
-            <span className="font-display text-xs text-muted-foreground">SOLUTIONS PVT LTD</span>
+            <span className="font-display text-xs text-muted-foreground">
+              SOLUTIONS PVT LTD
+            </span>
           </div>
         </a>
 
+        {/* Desktop Navigation */}
         <nav className="hidden md:flex items-center gap-1">
           {navItems.map((item) => (
             <a
@@ -46,23 +57,33 @@ const Header = () => {
               {item.label}
             </a>
           ))}
+
+          {/* Login Button */}
           <a
-            href="#"
+            href="https://trakzee.uffizio.com/jsp/login/Alphatechservices"
+            target="_blank"
+            rel="noopener noreferrer"
             className="ml-4 flex items-center gap-2 px-5 py-2 rounded-md gold-gradient-bg text-primary-foreground font-semibold text-sm transition-transform hover:scale-105"
           >
             <LogIn className="h-4 w-4" /> Login
           </a>
         </nav>
 
+        {/* Mobile Menu Button */}
         <button
           onClick={() => setMobileOpen(!mobileOpen)}
           className="md:hidden text-primary p-2"
           aria-label="Toggle menu"
         >
-          {mobileOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+          {mobileOpen ? (
+            <X className="h-6 w-6" />
+          ) : (
+            <Menu className="h-6 w-6" />
+          )}
         </button>
       </div>
 
+      {/* Mobile Navigation */}
       {mobileOpen && (
         <nav className="md:hidden bg-background border-t border-border px-4 pb-4">
           {navItems.map((item) => (
@@ -71,14 +92,20 @@ const Header = () => {
               href={item.href}
               onClick={() => handleClick(item.href)}
               className={`block px-4 py-3 rounded-md text-sm font-medium ${
-                active === item.href ? "bg-primary/10 text-primary" : "text-foreground/70"
+                active === item.href
+                  ? "bg-primary/10 text-primary"
+                  : "text-foreground/70"
               }`}
             >
               {item.label}
             </a>
           ))}
+
+          {/* Mobile Login Button */}
           <a
-            href="#"
+            href="https://trakzee.uffizio.com/jsp/login/Alphatechservices"
+            target="_blank"
+            rel="noopener noreferrer"
             className="mt-2 flex items-center justify-center gap-2 px-5 py-3 rounded-md gold-gradient-bg text-primary-foreground font-semibold text-sm"
           >
             <LogIn className="h-4 w-4" /> Login

@@ -5,34 +5,34 @@ const tiers = [
   {
     title: "GPS Trackers",
     items: [
-      { name: "G17H Wired GPS", price: "₹3,600" },
-      { name: "G17H Wireless GPS", price: "₹5,000" },
-      { name: "G17S Wired (Voice+Track)", price: "₹5,000" },
-      { name: "G17S Wireless (Voice+Track)", price: "₹6,000" },
-      { name: "Wireless GPS G60 Magnet", price: "₹5,000" },
+      { name: "Wired GPS", price: "₹3,499" },
+      { name: "Wireless GPS", price: "₹4,999" },
+      { name: "Wired (Voice+Track)", price: "₹6,999" },
+      { name: "Wireless (Voice+Track)", price: "₹5,999" },
+      { name: "Wireless GPS Magnet", price: "₹4,999" },
       { name: "VLTD AIS140 Taxi Board", price: "₹11,999" },
     ],
   },
   {
     title: "Dash Cameras",
     items: [
-      { name: "Memory Card Based", price: "₹7,500" },
-      { name: "Bluetooth Version", price: "₹7,500" },
-      { name: "Live SIM Based", price: "₹16,000" },
+      { name: "A500s Pro Plus + Dash Camera", price: "₹11,499-14,999" },
+      { name: "Bluetooth Version", price: "₹6,499-8,499" },
+      { name: "Live SIM Based", price: "₹19,999" },
     ],
   },
   {
     title: "CC Cameras",
     items: [
-      { name: "IP Cameras", price: "Contact Us" },
-      { name: "WiFi Smart Cameras", price: "Contact Us" },
-      { name: "ColourVu Cameras", price: "Contact Us" },
+      { name: "IP  Dome Camera", price: "Contact Us" },
+      { name: "PTZ WiFi Smart Camera", price: "Contact Us" },
+      { name: "ColourVu Camera", price: "Contact Us" },
     ],
   },
   {
     title: "Biometrics",
     items: [
-      { name: "Aadhar Base Biometric", price: "₹32,000" },
+      { name: "Aadhar Base Biometric", price: "₹31,999" },
       { name: "ESSL Face & Fingerprint", price: "Contact Us" },
       { name: "Cloud Based Biometric", price: "Contact Us" },
     ],
@@ -40,8 +40,8 @@ const tiers = [
   {
     title: "Certification",
     items: [
-      { name: "VLTD AIS140 Taxi RTO Cert + GPS", price: "₹11,600" },
-      { name: "Mining AIS140 GPS Cert", price: "₹7,500" },
+      { name: "VLTD AIS140 Taxi RTO Cert + GPS", price: "₹11,599" },
+      { name: "Mining AIS140 GPS Cert", price: "₹7,499" },
     ],
   },
 ];
